@@ -1,115 +1,115 @@
 {
- "generated_at": "2026-12-02T05:19:06+00:00",
+ "generated_at": "2026-12-03T05:18:46+00:00",
  "latest_month": "2026-09",
- "latest_daily": "2026-11-30",
+ "latest_daily": "2026-12-01",
  "snapshot": {
   "ust_2y": {
-   "value": 4.74,
-   "date": "2026-11-30",
-   "chg_1w": 0.11,
-   "chg_1m": 0.18
+   "value": 4.84,
+   "date": "2026-12-01",
+   "chg_1w": 0.21,
+   "chg_1m": 0.28
   },
   "ust_5y": {
-   "value": 4.76,
-   "date": "2026-11-30",
-   "chg_1w": 0.02,
-   "chg_1m": 0.05
-  },
-  "ust_10y": {
-   "value": 4.93,
-   "date": "2026-11-30",
-   "chg_1w": 0.01,
-   "chg_1m": -0.01
-  },
-  "ust_30y": {
-   "value": 5.31,
-   "date": "2026-11-30",
-   "chg_1w": 0.02,
-   "chg_1m": 0.0
-  },
-  "s2s10": {
-   "value": 19.0,
-   "date": "2026-11-30",
-   "chg_1w": -10.0,
-   "chg_1m": -19.0
-  },
-  "s5s30": {
-   "value": 55.0,
-   "date": "2026-11-30",
-   "chg_1w": 0.0,
-   "chg_1m": -5.0
-  },
-  "acm_tp10": {
-   "value": 0.632,
-   "date": "2026-11-30",
-   "chg_1w": -0.033,
-   "chg_1m": -0.05
-  },
-  "acm_rn10": {
-   "value": 4.325,
-   "date": "2026-11-30",
-   "chg_1w": 0.039,
-   "chg_1m": 0.096
-  },
-  "be_5y": {
-   "value": 2.17,
-   "date": "2026-11-30",
-   "chg_1w": 0.02,
-   "chg_1m": -0.29
-  },
-  "be_10y": {
-   "value": 2.15,
-   "date": "2026-11-30",
-   "chg_1w": 0.02,
-   "chg_1m": -0.19
-  },
-  "be_5y5y": {
-   "value": 2.13,
-   "date": "2026-11-30",
-   "chg_1w": 0.02,
-   "chg_1m": -0.09
-  },
-  "real_10y": {
-   "value": 2.78,
-   "date": "2026-11-30",
-   "chg_1w": -0.01,
+   "value": 4.89,
+   "date": "2026-12-01",
+   "chg_1w": 0.2,
    "chg_1m": 0.18
   },
-  "sofr": {
-   "value": 4.03,
-   "date": "2026-11-30",
+  "ust_10y": {
+   "value": 5.06,
+   "date": "2026-12-01",
+   "chg_1w": 0.15,
+   "chg_1m": 0.12
+  },
+  "ust_30y": {
+   "value": 5.41,
+   "date": "2026-12-01",
    "chg_1w": 0.11,
-   "chg_1m": 0.08
+   "chg_1m": 0.1
+  },
+  "s2s10": {
+   "value": 22.0,
+   "date": "2026-12-01",
+   "chg_1w": -6.0,
+   "chg_1m": -16.0
+  },
+  "s5s30": {
+   "value": 52.0,
+   "date": "2026-12-01",
+   "chg_1w": -9.0,
+   "chg_1m": -8.0
+  },
+  "acm_tp10": {
+   "value": 0.661,
+   "date": "2026-12-01",
+   "chg_1w": 0.011,
+   "chg_1m": -0.019
+  },
+  "acm_rn10": {
+   "value": 4.361,
+   "date": "2026-12-01",
+   "chg_1w": 0.083,
+   "chg_1m": 0.13
+  },
+  "be_5y": {
+   "value": 2.2,
+   "date": "2026-12-01",
+   "chg_1w": 0.09,
+   "chg_1m": -0.26
+  },
+  "be_10y": {
+   "value": 2.18,
+   "date": "2026-12-01",
+   "chg_1w": 0.06,
+   "chg_1m": -0.16
+  },
+  "be_5y5y": {
+   "value": 2.16,
+   "date": "2026-12-01",
+   "chg_1w": 0.03,
+   "chg_1m": -0.06
+  },
+  "real_10y": {
+   "value": 2.88,
+   "date": "2026-12-01",
+   "chg_1w": 0.09,
+   "chg_1m": 0.28
+  },
+  "sofr": {
+   "value": 4.02,
+   "date": "2026-12-01",
+   "chg_1w": 0.08,
+   "chg_1m": 0.07
   },
   "effr": {
    "value": 3.89,
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chg_1w": 0.01,
    "chg_1m": 0.01
   },
   "ff_upper": {
    "value": 4.0,
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "ff_lower": {
    "value": 3.75,
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "priced_12m_proxy": {
-   "value": 75.0,
-   "date": "2026-11-30",
-   "chg_1w": 6.0,
-   "chg_1m": 27.0
+   "value": 80.0,
+   "date": "2026-12-01",
+   "chg_1w": 9.0,
+   "chg_1m": 32.0
   },
   "gold": {
-   "value": 3665.8,
-   "date": "2026-11-30",
-   "chg_1w": 14.4,
-   "chg_1m": -233.1
+   "value": 3627.7,
+   "date": "2026-12-01",
+   "chg_1w": 65.8,
+   "chg_1m": -271.2
   },
   "fwd_1y1y": {
    "value": 4.69,
@@ -199,8 +199,8 @@
  },
  "nowcasts": {
   "cleveland": {
-   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.41, "Core CPI Inflation": 0.24, "PCE Inflation": 0.37, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.0, "Core CPI Inflation": 0.21, "PCE Inflation": 0.14, "Core PCE Inflation": 0.27}}],
-   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 4.28, "Core CPI Inflation": 3.4, "PCE Inflation": 3.98, "Core PCE Inflation": 3.54}}]
+   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.41, "Core CPI Inflation": 0.24, "PCE Inflation": 0.37, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.06, "Core CPI Inflation": 0.21, "PCE Inflation": 0.1, "Core PCE Inflation": 0.27}}],
+   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 4.11, "Core CPI Inflation": 3.4, "PCE Inflation": 3.88, "Core PCE Inflation": 3.54}}]
   },
   "gdpnow": {
    "quarter": "2026-Q4",
@@ -542,7 +542,8 @@
    "2026-11-27": 68.8,
    "2026-11-30": 72.3,
    "2026-12-01": 60.5
-  }
+  },
+  "stale": true
  },
  "auctions": {
   "recent": [{"date": "2026-10-08", "term": "29-Year 10-Month", "type": "Bond", "reopening": true, "size_bn": 22.0, "high_yield": 5.618, "btc": 2.54, "dealer_pct": 6.6, "indirect_pct": 70.4, "direct_pct": 20.3, "btc_avg6": 2.41, "dealer_pct_avg6": 9.08, "indirect_pct_avg6": 61.77}, {"date": "2026-10-07", "term": "9-Year 10-Month", "type": "Note", "reopening": true, "size_bn": 39.0, "high_yield": 5.3, "btc": 2.77, "dealer_pct": 2.5, "indirect_pct": 77.8, "direct_pct": 16.6, "btc_avg6": 2.54, "dealer_pct_avg6": 7.72, "indirect_pct_avg6": 66.43}, {"date": "2026-10-06", "term": "3-Year", "type": "Note", "reopening": false, "size_bn": 58.0, "high_yield": 4.932, "btc": 2.62, "dealer_pct": 10.3, "indirect_pct": 55.3, "direct_pct": 30.4, "btc_avg6": 2.65, "dealer_pct_avg6": 11.18, "indirect_pct_avg6": 58.42}, {"date": "2026-09-24", "term": "7-Year", "type": "Note", "reopening": false, "size_bn": 44.0, "high_yield": 5.085, "btc": 2.42, "dealer_pct": 10.8, "indirect_pct": 49.1, "direct_pct": 26.0, "btc_avg6": 2.49, "dealer_pct_avg6": 10.7, "indirect_pct_avg6": 57.2}, {"date": "2026-09-23", "term": "5-Year", "type": "Note", "reopening": false, "size_bn": 70.0, "high_yield": 5.033, "btc": 2.21, "dealer_pct": 13.6, "indirect_pct": 47.0, "direct_pct": 25.9, "btc_avg6": 2.33, "dealer_pct_avg6": 11.45, "indirect_pct_avg6": 57.68}, {"date": "2026-09-22", "term": "2-Year", "type": "Note", "reopening": false, "size_bn": 69.0, "high_yield": 4.787, "btc": 2.63, "dealer_pct": 11.2, "indirect_pct": 49.3, "direct_pct": 24.7, "btc_avg6": 2.6, "dealer_pct_avg6": 11.55, "indirect_pct_avg6": 51.35}, {"date": "2026-09-15", "term": "19-Year 11-Month", "type": "Bond", "reopening": true, "size_bn": 13.0, "high_yield": 5.42, "btc": 2.57, "dealer_pct": 16.7, "indirect_pct": 52.1, "direct_pct": 30.5, "btc_avg6": 2.65, "dealer_pct_avg6": 9.82, "indirect_pct_avg6": 62.53}, {"date": "2026-09-10", "term": "29-Year 11-Month", "type": "Bond", "reopening": true, "size_bn": 22.0, "high_yield": 5.308, "btc": 2.61, "dealer_pct": 2.2, "indirect_pct": 79.3, "direct_pct": 18.3, "btc_avg6": 2.38, "dealer_pct_avg6": 10.27, "indirect_pct_avg6": 59.1}, {"date": "2026-09-09", "term": "9-Year 11-Month", "type": "Note", "reopening": true, "size_bn": 39.0, "high_yield": 4.834, "btc": 2.71, "dealer_pct": 4.3, "indirect_pct": 79.0, "direct_pct": 16.5, "btc_avg6": 2.49, "dealer_pct_avg6": 9.12, "indirect_pct_avg6": 65.65}, {"date": "2026-09-08", "term": "3-Year", "type": "Note", "reopening": false, "size_bn": 58.0, "high_yield": 4.474, "btc": 2.72, "dealer_pct": 10.8, "indirect_pct": 61.7, "direct_pct": 26.8, "btc_avg6": 2.62, "dealer_pct_avg6": 12.62, "indirect_pct_avg6": 58.07}, {"date": "2026-08-27", "term": "7-Year", "type": "Note", "reopening": false, "size_bn": 44.0, "high_yield": 4.512, "btc": 2.5, "dealer_pct": 10.8, "indirect_pct": 53.7, "direct_pct": 23.8, "btc_avg6": 2.49, "dealer_pct_avg6": 10.45, "indirect_pct_avg6": 57.7}, {"date": "2026-08-26", "term": "5-Year", "type": "Note", "reopening": false, "size_bn": 70.0, "high_yield": 4.393, "btc": 2.37, "dealer_pct": 8.9, "indirect_pct": 54.3, "direct_pct": 25.1, "btc_avg6": 2.32, "dealer_pct_avg6": 11.87, "indirect_pct_avg6": 57.92}, {"date": "2026-08-25", "term": "2-Year", "type": "Note", "reopening": false, "size_bn": 69.0, "high_yield": 4.204, "btc": 2.6, "dealer_pct": 9.5, "indirect_pct": 57.7, "direct_pct": 20.2, "btc_avg6": 2.61, "dealer_pct_avg6": 11.42, "indirect_pct_avg6": 50.02}, {"date": "2026-08-19", "term": "20-Year", "type": "Bond", "reopening": false, "size_bn": 16.0, "high_yield": 5.204, "btc": 2.53, "dealer_pct": 10.9, "indirect_pct": 55.1, "direct_pct": 21.5, "btc_avg6": 2.62, "dealer_pct_avg6": 10.62, "indirect_pct_avg6": 61.53}, {"date": "2026-08-13", "term": "30-Year", "type": "Bond", "reopening": false, "size_bn": 25.0, "high_yield": 5.216, "btc": 2.39, "dealer_pct": 9.2, "indirect_pct": 53.1, "direct_pct": 17.2, "btc_avg6": 2.43, "dealer_pct_avg6": 9.5, "indirect_pct_avg6": 59.32}, {"date": "2026-08-12", "term": "10-Year", "type": "Note", "reopening": false, "size_bn": 42.0, "high_yield": 4.683, "btc": 2.53, "dealer_pct": 6.8, "indirect_pct": 61.0, "direct_pct": 11.7, "btc_avg6": 2.47, "dealer_pct_avg6": 9.72, "indirect_pct_avg6": 63.83}, {"date": "2026-08-11", "term": "3-Year", "type": "Note", "reopening": false, "size_bn": 58.0, "high_yield": 4.291, "btc": 2.71, "dealer_pct": 9.3, "indirect_pct": 50.7, "direct_pct": 19.0, "btc_avg6": 2.6, "dealer_pct_avg6": 12.48, "indirect_pct_avg6": 57.0}, {"date": "2026-07-28", "term": "7-Year", "type": "Note", "reopening": false, "size_bn": 44.0, "high_yield": 4.473, "btc": 2.49, "dealer_pct": 11.7, "indirect_pct": 63.0, "direct_pct": 15.2, "btc_avg6": 2.48, "dealer_pct_avg6": 10.2, "indirect_pct_avg6": 57.58}, {"date": "2026-07-27", "term": "5-Year", "type": "Note", "reopening": false, "size_bn": 70.0, "high_yield": 4.408, "btc": 2.28, "dealer_pct": 12.2, "indirect_pct": 53.2, "direct_pct": 24.4, "btc_avg6": 2.33, "dealer_pct_avg6": 11.52, "indirect_pct_avg6": 58.48}, {"date": "2026-07-27", "term": "2-Year", "type": "Note", "reopening": false, "size_bn": 69.0, "high_yield": 4.315, "btc": 2.66, "dealer_pct": 8.3, "indirect_pct": 50.1, "direct_pct": 30.1, "btc_avg6": 2.62, "dealer_pct_avg6": 11.17, "indirect_pct_avg6": 51.65}],
@@ -647,63 +648,63 @@
   },
   "fred:DGS3MO": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:DGS6MO": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:DGS1": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:DGS2": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:DGS5": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:DGS10": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:DGS30": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:DFII10": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:T5YIE": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-02"
   },
   "fred:T10YIE": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-02"
   },
   "fred:T5YIFR": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-02"
   },
   "fred:SOFR": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:EFFR": {
    "ok": true,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "fred:DFEDTARU": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DFEDTARL": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:THREEFYTP10": {
    "ok": true,
@@ -726,10 +727,12 @@
    "ok": true
   },
   "refinitiv:policy_pricing": {
-   "ok": true
+   "ok": false,
+   "error": "RDP returned no prices for any RIC"
   },
   "refinitiv:ois_history": {
-   "ok": true
+   "ok": false,
+   "error": "no fresh OIS history this run"
   },
   "yahoo:gold": {
    "ok": true
