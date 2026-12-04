@@ -1,115 +1,115 @@
 {
- "generated_at": "2026-12-03T05:18:46+00:00",
+ "generated_at": "2026-12-04T05:18:48+00:00",
  "latest_month": "2026-09",
- "latest_daily": "2026-12-01",
+ "latest_daily": "2026-12-03",
  "snapshot": {
   "ust_2y": {
-   "value": 4.84,
-   "date": "2026-12-01",
-   "chg_1w": 0.21,
-   "chg_1m": 0.28
+   "value": 4.86,
+   "date": "2026-12-03",
+   "chg_1w": 0.25,
+   "chg_1m": 0.25
   },
   "ust_5y": {
-   "value": 4.89,
-   "date": "2026-12-01",
-   "chg_1w": 0.2,
+   "value": 4.92,
+   "date": "2026-12-03",
+   "chg_1w": 0.27,
    "chg_1m": 0.18
   },
   "ust_10y": {
-   "value": 5.06,
-   "date": "2026-12-01",
-   "chg_1w": 0.15,
-   "chg_1m": 0.12
+   "value": 5.08,
+   "date": "2026-12-03",
+   "chg_1w": 0.23,
+   "chg_1m": 0.13
   },
   "ust_30y": {
-   "value": 5.41,
-   "date": "2026-12-01",
-   "chg_1w": 0.11,
+   "value": 5.42,
+   "date": "2026-12-03",
+   "chg_1w": 0.18,
    "chg_1m": 0.1
   },
   "s2s10": {
    "value": 22.0,
-   "date": "2026-12-01",
-   "chg_1w": -6.0,
-   "chg_1m": -16.0
+   "date": "2026-12-03",
+   "chg_1w": -2.0,
+   "chg_1m": -12.0
   },
   "s5s30": {
-   "value": 52.0,
-   "date": "2026-12-01",
+   "value": 50.0,
+   "date": "2026-12-03",
    "chg_1w": -9.0,
    "chg_1m": -8.0
   },
   "acm_tp10": {
-   "value": 0.661,
-   "date": "2026-12-01",
-   "chg_1w": 0.011,
-   "chg_1m": -0.019
+   "value": 0.65,
+   "date": "2026-12-02",
+   "chg_1w": 0.041,
+   "chg_1m": -0.07
   },
   "acm_rn10": {
-   "value": 4.361,
-   "date": "2026-12-01",
-   "chg_1w": 0.083,
-   "chg_1m": 0.13
+   "value": 4.381,
+   "date": "2026-12-02",
+   "chg_1w": 0.114,
+   "chg_1m": 0.142
   },
   "be_5y": {
-   "value": 2.2,
-   "date": "2026-12-01",
-   "chg_1w": 0.09,
-   "chg_1m": -0.26
+   "value": 2.15,
+   "date": "2026-12-03",
+   "chg_1w": 0.02,
+   "chg_1m": -0.24
   },
   "be_10y": {
-   "value": 2.18,
-   "date": "2026-12-01",
-   "chg_1w": 0.06,
-   "chg_1m": -0.16
+   "value": 2.13,
+   "date": "2026-12-03",
+   "chg_1w": 0.01,
+   "chg_1m": -0.17
   },
   "be_5y5y": {
-   "value": 2.16,
-   "date": "2026-12-01",
-   "chg_1w": 0.03,
-   "chg_1m": -0.06
+   "value": 2.11,
+   "date": "2026-12-03",
+   "chg_1w": 0.0,
+   "chg_1m": -0.1
   },
   "real_10y": {
-   "value": 2.88,
-   "date": "2026-12-01",
-   "chg_1w": 0.09,
-   "chg_1m": 0.28
+   "value": 2.95,
+   "date": "2026-12-03",
+   "chg_1w": 0.22,
+   "chg_1m": 0.3
   },
   "sofr": {
-   "value": 4.02,
-   "date": "2026-12-01",
-   "chg_1w": 0.08,
-   "chg_1m": 0.07
+   "value": 3.99,
+   "date": "2026-12-02",
+   "chg_1w": 0.04,
+   "chg_1m": 0.04
   },
   "effr": {
    "value": 3.89,
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "chg_1w": 0.01,
    "chg_1m": 0.01
   },
   "ff_upper": {
    "value": 4.0,
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "ff_lower": {
    "value": 3.75,
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "priced_12m_proxy": {
-   "value": 80.0,
-   "date": "2026-12-01",
-   "chg_1w": 9.0,
-   "chg_1m": 32.0
+   "value": 83.0,
+   "date": "2026-12-02",
+   "chg_1w": 15.0,
+   "chg_1m": 33.0
   },
   "gold": {
-   "value": 3627.7,
-   "date": "2026-12-01",
-   "chg_1w": 65.8,
-   "chg_1m": -271.2
+   "value": 3770.9,
+   "date": "2026-12-03",
+   "chg_1w": 235.1,
+   "chg_1m": -169.5
   },
   "fwd_1y1y": {
    "value": 4.69,
@@ -199,8 +199,8 @@
  },
  "nowcasts": {
   "cleveland": {
-   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.41, "Core CPI Inflation": 0.24, "PCE Inflation": 0.37, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.06, "Core CPI Inflation": 0.21, "PCE Inflation": 0.1, "Core PCE Inflation": 0.27}}],
-   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 4.11, "Core CPI Inflation": 3.4, "PCE Inflation": 3.88, "Core PCE Inflation": 3.54}}]
+   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.42, "Core CPI Inflation": 0.24, "PCE Inflation": 0.37, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.06, "Core CPI Inflation": 0.21, "PCE Inflation": 0.1, "Core PCE Inflation": 0.27}}],
+   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 4.12, "Core CPI Inflation": 3.4, "PCE Inflation": 3.89, "Core PCE Inflation": 3.54}}]
   },
   "gdpnow": {
    "quarter": "2026-Q4",
@@ -550,7 +550,7 @@
   "upcoming": []
  },
  "fed_news": [{"kind": "speeches", "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas", "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm", "date": "2026-11-25"}, {"kind": "monetary", "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm", "date": "2026-11-24"}, {"kind": "speeches", "title": "Cook, The U.S. Economy in Global Context", "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm", "date": "2026-11-20"}, {"kind": "speeches", "title": "Waller, Opening Remarks", "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm", "date": "2026-11-20"}, {"kind": "speeches", "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks", "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm", "date": "2026-11-19"}, {"kind": "monetary", "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm", "date": "2026-11-18"}, {"kind": "speeches", "title": "Barr, Investing in America’s Underserved Communities", "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm", "date": "2026-11-18"}, {"kind": "speeches", "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets", "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm", "date": "2026-11-17"}, {"kind": "speeches", "title": "Warsh, Opening Remarks", "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm", "date": "2026-11-16"}, {"kind": "speeches", "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence", "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm", "date": "2026-11-16"}, {"kind": "speeches", "title": "Jefferson, New Technology, Old Questions: Productivity Puzzles and the Macroeconomy", "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm", "date": "2026-11-14"}, {"kind": "monetary", "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm", "date": "2026-11-12"}],
- "upcoming_releases": [{"id": "claims", "label": "Initial jobless claims", "date": "2026-12-03", "source": "DoL"}, {"id": "cot", "label": "CFTC positioning (COT)", "date": "2026-12-04", "source": "CFTC"}, {"id": "fomc", "label": "FOMC decision + SEP", "date": "2026-12-09", "source": "Federal Reserve"}, {"id": "PCE inflation", "label": "PCE inflation", "date": "2026-12-23", "source": "BEA"}],
+ "upcoming_releases": [{"id": "cot", "label": "CFTC positioning (COT)", "date": "2026-12-04", "source": "CFTC"}, {"id": "fomc", "label": "FOMC decision + SEP", "date": "2026-12-09", "source": "Federal Reserve"}, {"id": "claims", "label": "Initial jobless claims", "date": "2026-12-10", "source": "DoL"}, {"id": "PCE inflation", "label": "PCE inflation", "date": "2026-12-23", "source": "BEA"}],
  "notes": [],
  "events": [{"id": "covid", "date": "2020-03", "category": "shock", "label": "COVID-19 shock", "description": "Emergency cuts take the target range to 0–0.25% and the Fed restarts large-scale asset purchases."}, {"id": "fait", "date": "2020-08", "category": "policy", "label": "Flexible average inflation targeting", "description": "Revised framework: the Fed aims for inflation moderately above 2% for some time after periods of undershooting."}, {"id": "liftoff", "date": "2022-03", "category": "policy", "label": "Hiking cycle begins", "description": "First rate rise since 2018, as inflation runs well above target."}, {"id": "svb", "date": "2023-03", "category": "shock", "label": "Regional bank stress", "description": "Silicon Valley Bank fails; the Fed sets up the Bank Term Funding Program."}, {"id": "peak", "date": "2023-07", "category": "policy", "label": "Final hike of the cycle", "description": "Target range reaches 5.25–5.50%, where it stays for over a year."}, {"id": "first-cut", "date": "2024-09", "category": "policy", "label": "Easing begins", "description": "A 50bp cut starts the easing cycle."}, {"id": "tariffs", "date": "2025-04", "category": "shock", "label": "Tariff shock", "description": "Broad US tariff increases announced, raising the near-term inflation outlook and growth risks."}],
  "sources": {
@@ -640,79 +640,78 @@
   },
   "fred:ICSA": {
    "ok": true,
-   "last": "2026-11-21"
+   "last": "2026-11-28"
   },
   "fred:CCSA": {
    "ok": true,
-   "last": "2026-11-14"
+   "last": "2026-11-21"
   },
   "fred:DGS3MO": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DGS6MO": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DGS1": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DGS2": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DGS5": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DGS10": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DGS30": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DFII10": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:T5YIE": {
    "ok": true,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "fred:T10YIE": {
    "ok": true,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "fred:T5YIFR": {
    "ok": true,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "fred:SOFR": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:EFFR": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "fred:DFEDTARU": {
    "ok": true,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "fred:DFEDTARL": {
    "ok": true,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "fred:THREEFYTP10": {
    "ok": true,
    "last": "2026-11-27"
   },
   "treasury:curves": {
-   "ok": false,
-   "error": "GET https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all failed: HTTP 404: <!doctype html><html lang=en-us><head><meta charset=utf-8><meta name="
+   "ok": true
   },
   "nyfed:acm": {
    "ok": true
