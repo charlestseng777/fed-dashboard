@@ -1,115 +1,115 @@
 {
- "generated_at": "2026-12-07T05:18:44+00:00",
+ "generated_at": "2026-12-08T05:18:43+00:00",
  "latest_month": "2026-09",
- "latest_daily": "2026-12-03",
+ "latest_daily": "2026-12-07",
  "snapshot": {
   "ust_2y": {
-   "value": 4.86,
-   "date": "2026-12-03",
-   "chg_1w": 0.25,
-   "chg_1m": 0.25
+   "value": 4.79,
+   "date": "2026-12-07",
+   "chg_1w": 0.05,
+   "chg_1m": 0.28
   },
   "ust_5y": {
-   "value": 4.92,
-   "date": "2026-12-03",
-   "chg_1w": 0.27,
-   "chg_1m": 0.18
+   "value": 4.84,
+   "date": "2026-12-07",
+   "chg_1w": 0.08,
+   "chg_1m": 0.2
   },
   "ust_10y": {
-   "value": 5.08,
-   "date": "2026-12-03",
-   "chg_1w": 0.23,
-   "chg_1m": 0.13
+   "value": 5.01,
+   "date": "2026-12-07",
+   "chg_1w": 0.08,
+   "chg_1m": 0.15
   },
   "ust_30y": {
-   "value": 5.42,
-   "date": "2026-12-03",
-   "chg_1w": 0.18,
-   "chg_1m": 0.1
+   "value": 5.37,
+   "date": "2026-12-07",
+   "chg_1w": 0.06,
+   "chg_1m": 0.11
   },
   "s2s10": {
    "value": 22.0,
-   "date": "2026-12-03",
-   "chg_1w": -2.0,
-   "chg_1m": -12.0
+   "date": "2026-12-07",
+   "chg_1w": 3.0,
+   "chg_1m": -13.0
   },
   "s5s30": {
-   "value": 50.0,
-   "date": "2026-12-03",
-   "chg_1w": -9.0,
-   "chg_1m": -8.0
+   "value": 53.0,
+   "date": "2026-12-07",
+   "chg_1w": -2.0,
+   "chg_1m": -9.0
   },
   "acm_tp10": {
-   "value": 0.651,
-   "date": "2026-12-03",
-   "chg_1w": 0.042,
-   "chg_1m": -0.024
+   "value": 0.629,
+   "date": "2026-12-04",
+   "chg_1w": -0.045,
+   "chg_1m": -0.075
   },
   "acm_rn10": {
-   "value": 4.389,
-   "date": "2026-12-03",
-   "chg_1w": 0.122,
-   "chg_1m": 0.142
+   "value": 4.348,
+   "date": "2026-12-04",
+   "chg_1w": 0.048,
+   "chg_1m": 0.115
   },
   "be_5y": {
-   "value": 2.15,
-   "date": "2026-12-03",
-   "chg_1w": 0.02,
-   "chg_1m": -0.24
+   "value": 2.11,
+   "date": "2026-12-07",
+   "chg_1w": -0.06,
+   "chg_1m": -0.18
   },
   "be_10y": {
-   "value": 2.13,
-   "date": "2026-12-03",
-   "chg_1w": 0.01,
-   "chg_1m": -0.17
+   "value": 2.12,
+   "date": "2026-12-07",
+   "chg_1w": -0.03,
+   "chg_1m": -0.11
   },
   "be_5y5y": {
-   "value": 2.11,
-   "date": "2026-12-03",
+   "value": 2.13,
+   "date": "2026-12-07",
    "chg_1w": 0.0,
-   "chg_1m": -0.1
+   "chg_1m": -0.04
   },
   "real_10y": {
-   "value": 2.95,
-   "date": "2026-12-03",
-   "chg_1w": 0.22,
-   "chg_1m": 0.3
+   "value": 2.89,
+   "date": "2026-12-07",
+   "chg_1w": 0.11,
+   "chg_1m": 0.26
   },
   "sofr": {
-   "value": 3.93,
-   "date": "2026-12-03",
-   "chg_1w": -0.02,
-   "chg_1m": -0.04
+   "value": 3.91,
+   "date": "2026-12-04",
+   "chg_1w": -0.07,
+   "chg_1m": -0.03
   },
   "effr": {
    "value": 3.89,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "chg_1w": 0.01,
    "chg_1m": 0.01
   },
   "ff_upper": {
    "value": 4.0,
-   "date": "2026-12-03",
+   "date": "2026-12-07",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "ff_lower": {
    "value": 3.75,
-   "date": "2026-12-03",
+   "date": "2026-12-07",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "priced_12m_proxy": {
-   "value": 82.0,
-   "date": "2026-12-03",
-   "chg_1w": 14.0,
-   "chg_1m": 30.0
+   "value": 78.0,
+   "date": "2026-12-04",
+   "chg_1w": 5.0,
+   "chg_1m": 27.0
   },
   "gold": {
-   "value": 3770.9,
-   "date": "2026-12-03",
-   "chg_1w": 235.1,
-   "chg_1m": -169.5
+   "value": 3784.8,
+   "date": "2026-12-07",
+   "chg_1w": 119.0,
+   "chg_1m": -290.1
   },
   "fwd_1y1y": {
    "value": 4.69,
@@ -199,8 +199,8 @@
  },
  "nowcasts": {
   "cleveland": {
-   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.4, "Core CPI Inflation": 0.24, "PCE Inflation": 0.36, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.06, "Core CPI Inflation": 0.21, "PCE Inflation": 0.1, "Core PCE Inflation": 0.27}}],
-   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 4.09, "Core CPI Inflation": 3.4, "PCE Inflation": 3.87, "Core PCE Inflation": 3.54}}]
+   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.38, "Core CPI Inflation": 0.24, "PCE Inflation": 0.35, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.06, "Core CPI Inflation": 0.21, "PCE Inflation": 0.1, "Core PCE Inflation": 0.27}}],
+   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 4.06, "Core CPI Inflation": 3.4, "PCE Inflation": 3.86, "Core PCE Inflation": 3.54}}]
   },
   "gdpnow": {
    "quarter": "2026-Q4",
@@ -648,63 +648,63 @@
   },
   "fred:DGS3MO": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:DGS6MO": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:DGS1": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:DGS2": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:DGS5": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:DGS10": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:DGS30": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:DFII10": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:T5YIE": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:T10YIE": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:T5YIFR": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:SOFR": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:EFFR": {
    "ok": true,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "fred:DFEDTARU": {
    "ok": true,
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "fred:DFEDTARL": {
    "ok": true,
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "fred:THREEFYTP10": {
    "ok": true,
