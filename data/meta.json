@@ -1,127 +1,127 @@
 {
- "generated_at": "2026-12-08T05:18:43+00:00",
+ "generated_at": "2026-12-09T05:18:43+00:00",
  "latest_month": "2026-09",
- "latest_daily": "2026-12-07",
+ "latest_daily": "2026-12-08",
  "snapshot": {
   "ust_2y": {
-   "value": 4.79,
-   "date": "2026-12-07",
-   "chg_1w": 0.05,
-   "chg_1m": 0.28
+   "value": 4.83,
+   "date": "2026-12-08",
+   "chg_1w": -0.01,
+   "chg_1m": 0.32
   },
   "ust_5y": {
-   "value": 4.84,
-   "date": "2026-12-07",
-   "chg_1w": 0.08,
-   "chg_1m": 0.2
+   "value": 4.85,
+   "date": "2026-12-08",
+   "chg_1w": -0.04,
+   "chg_1m": 0.21
   },
   "ust_10y": {
    "value": 5.01,
-   "date": "2026-12-07",
-   "chg_1w": 0.08,
+   "date": "2026-12-08",
+   "chg_1w": -0.05,
    "chg_1m": 0.15
   },
   "ust_30y": {
-   "value": 5.37,
-   "date": "2026-12-07",
-   "chg_1w": 0.06,
-   "chg_1m": 0.11
+   "value": 5.38,
+   "date": "2026-12-08",
+   "chg_1w": -0.03,
+   "chg_1m": 0.12
   },
   "s2s10": {
-   "value": 22.0,
-   "date": "2026-12-07",
-   "chg_1w": 3.0,
-   "chg_1m": -13.0
+   "value": 18.0,
+   "date": "2026-12-08",
+   "chg_1w": -4.0,
+   "chg_1m": -17.0
   },
   "s5s30": {
    "value": 53.0,
-   "date": "2026-12-07",
-   "chg_1w": -2.0,
+   "date": "2026-12-08",
+   "chg_1w": 1.0,
    "chg_1m": -9.0
   },
   "acm_tp10": {
-   "value": 0.629,
-   "date": "2026-12-04",
-   "chg_1w": -0.045,
-   "chg_1m": -0.075
+   "value": 0.672,
+   "date": "2026-12-07",
+   "chg_1w": 0.042,
+   "chg_1m": 0.031
   },
   "acm_rn10": {
-   "value": 4.348,
-   "date": "2026-12-04",
-   "chg_1w": 0.048,
-   "chg_1m": 0.115
+   "value": 4.364,
+   "date": "2026-12-07",
+   "chg_1w": 0.037,
+   "chg_1m": 0.141
   },
   "be_5y": {
-   "value": 2.11,
-   "date": "2026-12-07",
-   "chg_1w": -0.06,
-   "chg_1m": -0.18
+   "value": 2.13,
+   "date": "2026-12-08",
+   "chg_1w": -0.07,
+   "chg_1m": -0.16
   },
   "be_10y": {
-   "value": 2.12,
-   "date": "2026-12-07",
-   "chg_1w": -0.03,
-   "chg_1m": -0.11
+   "value": 2.13,
+   "date": "2026-12-08",
+   "chg_1w": -0.05,
+   "chg_1m": -0.1
   },
   "be_5y5y": {
    "value": 2.13,
-   "date": "2026-12-07",
-   "chg_1w": 0.0,
+   "date": "2026-12-08",
+   "chg_1w": -0.03,
    "chg_1m": -0.04
   },
   "real_10y": {
-   "value": 2.89,
-   "date": "2026-12-07",
-   "chg_1w": 0.11,
-   "chg_1m": 0.26
+   "value": 2.88,
+   "date": "2026-12-08",
+   "chg_1w": 0.0,
+   "chg_1m": 0.25
   },
   "sofr": {
    "value": 3.91,
-   "date": "2026-12-04",
-   "chg_1w": -0.07,
-   "chg_1m": -0.03
+   "date": "2026-12-07",
+   "chg_1w": -0.12,
+   "chg_1m": 0.02
   },
   "effr": {
    "value": 3.89,
-   "date": "2026-12-04",
-   "chg_1w": 0.01,
+   "date": "2026-12-07",
+   "chg_1w": 0.0,
    "chg_1m": 0.01
   },
   "ff_upper": {
    "value": 4.0,
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "ff_lower": {
    "value": 3.75,
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "priced_12m_proxy": {
-   "value": 78.0,
-   "date": "2026-12-04",
-   "chg_1w": 5.0,
-   "chg_1m": 27.0
+   "value": 79.0,
+   "date": "2026-12-07",
+   "chg_1w": 4.0,
+   "chg_1m": 34.0
   },
   "gold": {
-   "value": 3784.8,
-   "date": "2026-12-07",
-   "chg_1w": 119.0,
-   "chg_1m": -290.1
+   "value": 3797.1,
+   "date": "2026-12-08",
+   "chg_1w": 169.4,
+   "chg_1m": -277.8
   },
   "fwd_1y1y": {
-   "value": 4.69,
-   "date": "2026-11-27",
-   "chg_1w": 0.065,
-   "chg_1m": -0.24
+   "value": 4.924,
+   "date": "2026-12-04",
+   "chg_1w": 0.234,
+   "chg_1m": 0.32
   },
   "be_2y": {
-   "value": 1.803,
-   "date": "2026-11-27",
-   "chg_1w": -0.051,
-   "chg_1m": -0.613
+   "value": 1.81,
+   "date": "2026-12-04",
+   "chg_1w": 0.007,
+   "chg_1m": -0.183
   },
   "ois_1y": {
    "value": 4.606,
@@ -199,12 +199,12 @@
  },
  "nowcasts": {
   "cleveland": {
-   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.38, "Core CPI Inflation": 0.24, "PCE Inflation": 0.35, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.06, "Core CPI Inflation": 0.21, "PCE Inflation": 0.1, "Core PCE Inflation": 0.27}}],
-   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 4.06, "Core CPI Inflation": 3.4, "PCE Inflation": 3.86, "Core PCE Inflation": 3.54}}]
+   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.09, "Core CPI Inflation": 0.24, "PCE Inflation": 0.18, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.06, "Core CPI Inflation": 0.21, "PCE Inflation": 0.1, "Core PCE Inflation": 0.27}}],
+   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 3.66, "Core CPI Inflation": 3.4, "PCE Inflation": 3.63, "Core PCE Inflation": 3.54}}]
   },
   "gdpnow": {
    "quarter": "2026-Q4",
-   "value": 3.1
+   "value": 1.61
   }
  },
  "quarterly": [
@@ -255,7 +255,7 @@
   {"quarter":"2026-Q1","gdp_growth":2.5,"gdpnow":1.24,"eci":3.43},
   {"quarter":"2026-Q2","gdp_growth":2.2,"gdpnow":1.54,"eci":3.38},
   {"quarter":"2026-Q3","gdp_growth":4.3,"gdpnow":3.27,"eci":3.37},
-  {"quarter":"2026-Q4","gdp_growth":null,"gdpnow":3.1,"eci":null}
+  {"quarter":"2026-Q4","gdp_growth":null,"gdpnow":1.61,"eci":null}
  ],
  "policy_pricing": {
   "source": "refinitiv",
@@ -648,63 +648,63 @@
   },
   "fred:DGS3MO": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:DGS6MO": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:DGS1": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:DGS2": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:DGS5": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:DGS10": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:DGS30": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:DFII10": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:T5YIE": {
    "ok": true,
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "fred:T10YIE": {
    "ok": true,
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "fred:T5YIFR": {
    "ok": true,
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "fred:SOFR": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:EFFR": {
    "ok": true,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "fred:DFEDTARU": {
    "ok": true,
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "fred:DFEDTARL": {
    "ok": true,
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "fred:THREEFYTP10": {
    "ok": true,
