@@ -1,115 +1,115 @@
 {
- "generated_at": "2026-12-10T05:18:52+00:00",
- "latest_month": "2026-09",
- "latest_daily": "2026-12-09",
+ "generated_at": "2026-12-11T05:18:50+00:00",
+ "latest_month": "2026-11",
+ "latest_daily": "2026-12-10",
  "snapshot": {
   "ust_2y": {
    "value": 4.78,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chg_1w": -0.08,
-   "chg_1m": 0.22
+   "chg_1m": 0.05
   },
   "ust_5y": {
    "value": 4.78,
-   "date": "2026-12-09",
-   "chg_1w": -0.13,
-   "chg_1m": 0.11
+   "date": "2026-12-10",
+   "chg_1w": -0.14,
+   "chg_1m": -0.03
   },
   "ust_10y": {
-   "value": 4.92,
-   "date": "2026-12-09",
+   "value": 4.93,
+   "date": "2026-12-10",
    "chg_1w": -0.15,
-   "chg_1m": 0.04
+   "chg_1m": -0.05
   },
   "ust_30y": {
-   "value": 5.31,
-   "date": "2026-12-09",
-   "chg_1w": -0.11,
-   "chg_1m": 0.05
+   "value": 5.3,
+   "date": "2026-12-10",
+   "chg_1w": -0.12,
+   "chg_1m": -0.05
   },
   "s2s10": {
-   "value": 14.0,
-   "date": "2026-12-09",
+   "value": 15.0,
+   "date": "2026-12-10",
    "chg_1w": -7.0,
-   "chg_1m": -18.0
+   "chg_1m": -10.0
   },
   "s5s30": {
-   "value": 53.0,
-   "date": "2026-12-09",
+   "value": 52.0,
+   "date": "2026-12-10",
    "chg_1w": 2.0,
-   "chg_1m": -6.0
+   "chg_1m": -2.0
   },
   "acm_tp10": {
-   "value": 0.615,
-   "date": "2026-12-08",
-   "chg_1w": -0.046,
-   "chg_1m": -0.026
+   "value": 0.595,
+   "date": "2026-12-09",
+   "chg_1w": -0.055,
+   "chg_1m": -0.112
   },
   "acm_rn10": {
-   "value": 4.362,
-   "date": "2026-12-08",
-   "chg_1w": 0.001,
-   "chg_1m": 0.139
+   "value": 4.359,
+   "date": "2026-12-09",
+   "chg_1w": -0.022,
+   "chg_1m": 0.142
   },
   "be_5y": {
    "value": 2.14,
-   "date": "2026-12-09",
-   "chg_1w": -0.05,
+   "date": "2026-12-10",
+   "chg_1w": -0.01,
    "chg_1m": -0.11
   },
   "be_10y": {
-   "value": 2.11,
-   "date": "2026-12-09",
-   "chg_1w": -0.05,
-   "chg_1m": -0.11
+   "value": 2.13,
+   "date": "2026-12-10",
+   "chg_1w": 0.0,
+   "chg_1m": -0.07
   },
   "be_5y5y": {
-   "value": 2.08,
-   "date": "2026-12-09",
-   "chg_1w": -0.05,
-   "chg_1m": -0.11
+   "value": 2.12,
+   "date": "2026-12-10",
+   "chg_1w": 0.01,
+   "chg_1m": -0.03
   },
   "real_10y": {
-   "value": 2.81,
-   "date": "2026-12-09",
-   "chg_1w": -0.1,
-   "chg_1m": 0.15
+   "value": 2.8,
+   "date": "2026-12-10",
+   "chg_1w": -0.15,
+   "chg_1m": 0.02
   },
   "sofr": {
    "value": 3.91,
-   "date": "2026-12-08",
-   "chg_1w": -0.11,
-   "chg_1m": 0.02
+   "date": "2026-12-09",
+   "chg_1w": -0.08,
+   "chg_1m": 0.03
   },
   "effr": {
    "value": 3.89,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "chg_1w": 0.0,
    "chg_1m": 0.01
   },
   "ff_upper": {
    "value": 4.0,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "ff_lower": {
    "value": 3.75,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "chg_1w": 0.0,
    "chg_1m": 0.0
   },
   "priced_12m_proxy": {
-   "value": 82.0,
-   "date": "2026-12-08",
-   "chg_1w": 2.0,
-   "chg_1m": 37.0
+   "value": 81.0,
+   "date": "2026-12-09",
+   "chg_1w": -2.0,
+   "chg_1m": 31.0
   },
   "gold": {
-   "value": 3801.8,
-   "date": "2026-12-09",
-   "chg_1w": 122.3,
-   "chg_1m": -312.7
+   "value": 3745.8,
+   "date": "2026-12-10",
+   "chg_1w": -25.1,
+   "chg_1m": -284.4
   },
   "fwd_1y1y": {
    "value": 4.924,
@@ -124,16 +124,16 @@
    "chg_1m": -0.183
   },
   "ois_1y": {
-   "value": 4.673,
-   "date": "2026-12-09",
-   "chg_1w": -0.019,
-   "chg_1m": 0.318
+   "value": 4.672,
+   "date": "2026-12-10",
+   "chg_1w": -0.018,
+   "chg_1m": 0.127
   },
   "ois_2y": {
-   "value": 4.638,
-   "date": "2026-12-09",
-   "chg_1w": -0.088,
-   "chg_1m": 0.232
+   "value": 4.634,
+   "date": "2026-12-10",
+   "chg_1w": -0.093,
+   "chg_1m": 0.044
   }
  },
  "fomc": {
@@ -155,13 +155,13 @@
    {"date":"2026-10-28","sep":false},
    {"date":"2026-12-09","sep":true},
    {"date":"2027-01-27","sep":false},
-   {"date":"2027-03-17","sep":false},
+   {"date":"2027-03-17","sep":true},
    {"date":"2027-04-28","sep":false},
-   {"date":"2027-06-09","sep":false},
+   {"date":"2027-06-09","sep":true},
    {"date":"2027-07-28","sep":false},
-   {"date":"2027-09-15","sep":false},
+   {"date":"2027-09-15","sep":true},
    {"date":"2027-10-27","sep":false},
-   {"date":"2027-11-17","sep":false}
+   {"date":"2027-11-17","sep":true}
   ],
   "next": {
    "date": "2027-01-27",
@@ -199,8 +199,8 @@
  },
  "nowcasts": {
   "cleveland": {
-   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.09, "Core CPI Inflation": 0.24, "PCE Inflation": 0.18, "Core PCE Inflation": 0.28}}, {"period": "November 2026", "values": {"CPI Inflation": -0.06, "Core CPI Inflation": 0.21, "PCE Inflation": 0.1, "Core PCE Inflation": 0.27}}],
-   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 3.66, "Core CPI Inflation": 3.4, "PCE Inflation": 3.63, "Core PCE Inflation": 3.54}}]
+   "monthly": [{"period": "December 2026", "values": {"CPI Inflation": 0.09, "Core CPI Inflation": 0.24, "PCE Inflation": 0.18, "Core PCE Inflation": 0.28}}],
+   "quarterly": [{"period": "2026 Q4", "values": {"CPI Inflation": 3.6, "Core CPI Inflation": 3.49, "PCE Inflation": 3.51, "Core PCE Inflation": 3.49}}]
   },
   "gdpnow": {
    "quarter": "2026-Q4",
@@ -260,13 +260,12 @@
  "policy_pricing": {
   "source": "refinitiv",
   "method": "historical",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "reference_rate": 3.89,
-  "meetings": [{"date": "2027-01-27", "implied_rate": 4.33, "change_bp": 44.0, "cumulative_bp": 44.0}, {"date": "2027-03-17", "implied_rate": 4.507, "change_bp": 17.7, "cumulative_bp": 61.7}, {"date": "2027-04-28", "implied_rate": 4.595, "change_bp": 8.8, "cumulative_bp": 70.5}, {"date": "2027-06-09", "implied_rate": 4.695, "change_bp": 10.0, "cumulative_bp": 80.5}, {"date": "2027-07-28", "implied_rate": 4.71, "change_bp": 1.5, "cumulative_bp": 82.0}, {"date": "2027-09-15", "implied_rate": 4.72, "change_bp": 1.0, "cumulative_bp": 83.0}, {"date": "2027-10-27", "implied_rate": 4.68, "change_bp": -4.0, "cumulative_bp": 79.0}, {"date": "2027-11-17", "implied_rate": 4.68, "change_bp": 0.0, "cumulative_bp": 79.0}],
-  "futures_strip": [{"month": "2026-12", "ric": "FFc1", "price": 95.9325, "implied_rate": 4.067}, {"month": "2027-01", "ric": "FFc2", "price": 95.835, "implied_rate": 4.165}, {"month": "2027-02", "ric": "FFc3", "price": 95.67, "implied_rate": 4.33}, {"month": "2027-03", "ric": "FFc4", "price": 95.59, "implied_rate": 4.41}, {"month": "2027-04", "ric": "FFc5", "price": 95.49, "implied_rate": 4.51}, {"month": "2027-05", "ric": "FFc6", "price": 95.405, "implied_rate": 4.595}, {"month": "2027-06", "ric": "FFc7", "price": 95.335, "implied_rate": 4.665}, {"month": "2027-07", "ric": "FFc8", "price": 95.305, "implied_rate": 4.695}, {"month": "2027-08", "ric": "FFc9", "price": 95.29, "implied_rate": 4.71}, {"month": "2027-09", "ric": "FFc10", "price": 95.285, "implied_rate": 4.715}, {"month": "2027-10", "ric": "FFc11", "price": 95.285, "implied_rate": 4.715}, {"month": "2027-11", "ric": "FFc12", "price": 95.32, "implied_rate": 4.68}, {"month": "2027-12", "ric": "FFc13", "price": 95.365, "implied_rate": 4.635}],
-  "sofr_ois": [{"tenor": "1M", "ric": "USDSROIS1M=", "rate": 4.195}, {"tenor": "3M", "ric": "USDSROIS3M=", "rate": 4.287}, {"tenor": "6M", "ric": "USDSROIS6M=", "rate": 4.456}, {"tenor": "1Y", "ric": "USDSROIS1Y=", "rate": 4.673}, {"tenor": "2Y", "ric": "USDSROIS2Y=", "rate": 4.638}, {"tenor": "3Y", "ric": "USDSROIS3Y=", "rate": 4.564}, {"tenor": "5Y", "ric": "USDSROIS5Y=", "rate": 4.496}, {"tenor": "10Y", "ric": "USDSROIS10Y=", "rate": 4.555}, {"tenor": "30Y", "ric": "USDSROIS30Y=", "rate": 4.673}],
+  "meetings": [{"date": "2027-01-27", "implied_rate": 4.33, "change_bp": 44.0, "cumulative_bp": 44.0}, {"date": "2027-03-17", "implied_rate": 4.496, "change_bp": 16.6, "cumulative_bp": 60.6}, {"date": "2027-04-28", "implied_rate": 4.59, "change_bp": 9.4, "cumulative_bp": 70.0}, {"date": "2027-06-09", "implied_rate": 4.683, "change_bp": 9.3, "cumulative_bp": 79.3}, {"date": "2027-07-28", "implied_rate": 4.705, "change_bp": 2.2, "cumulative_bp": 81.5}, {"date": "2027-09-15", "implied_rate": 4.705, "change_bp": 0.0, "cumulative_bp": 81.5}, {"date": "2027-10-27", "implied_rate": 4.67, "change_bp": -3.5, "cumulative_bp": 78.0}, {"date": "2027-11-17", "implied_rate": 4.67, "change_bp": 0.0, "cumulative_bp": 78.0}],
+  "futures_strip": [{"month": "2026-12", "ric": "FFc1", "price": 95.9325, "implied_rate": 4.067}, {"month": "2027-01", "ric": "FFc2", "price": 95.835, "implied_rate": 4.165}, {"month": "2027-02", "ric": "FFc3", "price": 95.67, "implied_rate": 4.33}, {"month": "2027-03", "ric": "FFc4", "price": 95.595, "implied_rate": 4.405}, {"month": "2027-04", "ric": "FFc5", "price": 95.5, "implied_rate": 4.5}, {"month": "2027-05", "ric": "FFc6", "price": 95.41, "implied_rate": 4.59}, {"month": "2027-06", "ric": "FFc7", "price": 95.345, "implied_rate": 4.655}, {"month": "2027-07", "ric": "FFc8", "price": 95.315, "implied_rate": 4.685}, {"month": "2027-08", "ric": "FFc9", "price": 95.295, "implied_rate": 4.705}, {"month": "2027-09", "ric": "FFc10", "price": 95.295, "implied_rate": 4.705}, {"month": "2027-10", "ric": "FFc11", "price": 95.295, "implied_rate": 4.705}, {"month": "2027-11", "ric": "FFc12", "price": 95.33, "implied_rate": 4.67}, {"month": "2027-12", "ric": "FFc13", "price": 95.375, "implied_rate": 4.625}],
+  "sofr_ois": [{"tenor": "1M", "ric": "USDSROIS1M=", "rate": 4.188}, {"tenor": "3M", "ric": "USDSROIS3M=", "rate": 4.291}, {"tenor": "6M", "ric": "USDSROIS6M=", "rate": 4.461}, {"tenor": "1Y", "ric": "USDSROIS1Y=", "rate": 4.672}, {"tenor": "2Y", "ric": "USDSROIS2Y=", "rate": 4.634}, {"tenor": "3Y", "ric": "USDSROIS3Y=", "rate": 4.561}, {"tenor": "5Y", "ric": "USDSROIS5Y=", "rate": 4.493}, {"tenor": "10Y", "ric": "USDSROIS10Y=", "rate": 4.544}, {"tenor": "30Y", "ric": "USDSROIS30Y=", "rate": 4.663}],
   "priced_12m_history": {
-   "2025-11-05": -72.2,
    "2025-11-06": -78.8,
    "2025-11-07": -79.7,
    "2025-11-10": -76.5,
@@ -541,7 +540,8 @@
    "2026-12-04": 58.5,
    "2026-12-07": 56.7,
    "2026-12-08": 61.0,
-   "2026-12-09": 56.8
+   "2026-12-09": 56.8,
+   "2026-12-10": 55.8
   }
  },
  "auctions": {
@@ -549,29 +549,29 @@
   "upcoming": []
  },
  "fed_news": [{"kind": "monetary", "title": "Federal Reserve issues FOMC statement", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "date": "2026-12-09"}, {"kind": "monetary", "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm", "date": "2026-12-09"}, {"kind": "speeches", "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas", "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm", "date": "2026-11-25"}, {"kind": "monetary", "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm", "date": "2026-11-24"}, {"kind": "speeches", "title": "Cook, The U.S. Economy in Global Context", "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm", "date": "2026-11-20"}, {"kind": "speeches", "title": "Waller, Opening Remarks", "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm", "date": "2026-11-20"}, {"kind": "speeches", "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks", "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm", "date": "2026-11-19"}, {"kind": "monetary", "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm", "date": "2026-11-18"}, {"kind": "speeches", "title": "Barr, Investing in America’s Underserved Communities", "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm", "date": "2026-11-18"}, {"kind": "speeches", "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets", "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm", "date": "2026-11-17"}, {"kind": "speeches", "title": "Warsh, Opening Remarks", "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm", "date": "2026-11-16"}, {"kind": "speeches", "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence", "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm", "date": "2026-11-16"}],
- "upcoming_releases": [{"id": "claims", "label": "Initial jobless claims", "date": "2026-12-10", "source": "DoL"}, {"id": "cot", "label": "CFTC positioning (COT)", "date": "2026-12-11", "source": "CFTC"}, {"id": "PCE inflation", "label": "PCE inflation", "date": "2026-12-23", "source": "BEA"}, {"id": "fomc", "label": "FOMC decision", "date": "2027-01-27", "source": "Federal Reserve"}],
+ "upcoming_releases": [{"id": "cot", "label": "CFTC positioning (COT)", "date": "2026-12-11", "source": "CFTC"}, {"id": "claims", "label": "Initial jobless claims", "date": "2026-12-17", "source": "DoL"}, {"id": "PCE inflation", "label": "PCE inflation", "date": "2026-12-23", "source": "BEA"}, {"id": "fomc", "label": "FOMC decision", "date": "2027-01-27", "source": "Federal Reserve"}],
  "notes": [],
  "events": [{"id": "covid", "date": "2020-03", "category": "shock", "label": "COVID-19 shock", "description": "Emergency cuts take the target range to 0–0.25% and the Fed restarts large-scale asset purchases."}, {"id": "fait", "date": "2020-08", "category": "policy", "label": "Flexible average inflation targeting", "description": "Revised framework: the Fed aims for inflation moderately above 2% for some time after periods of undershooting."}, {"id": "liftoff", "date": "2022-03", "category": "policy", "label": "Hiking cycle begins", "description": "First rate rise since 2018, as inflation runs well above target."}, {"id": "svb", "date": "2023-03", "category": "shock", "label": "Regional bank stress", "description": "Silicon Valley Bank fails; the Fed sets up the Bank Term Funding Program."}, {"id": "peak", "date": "2023-07", "category": "policy", "label": "Final hike of the cycle", "description": "Target range reaches 5.25–5.50%, where it stays for over a year."}, {"id": "first-cut", "date": "2024-09", "category": "policy", "label": "Easing begins", "description": "A 50bp cut starts the easing cycle."}, {"id": "tariffs", "date": "2025-04", "category": "shock", "label": "Tariff shock", "description": "Broad US tariff increases announced, raising the near-term inflation outlook and growth risks."}],
  "sources": {
   "fred:CPIAUCSL": {
    "ok": true,
-   "last": "2026-10-01"
+   "last": "2026-11-01"
   },
   "fred:CPILFESL": {
    "ok": true,
-   "last": "2026-10-01"
+   "last": "2026-11-01"
   },
   "fred:CUSR0000SASLE": {
    "ok": true,
-   "last": "2026-10-01"
+   "last": "2026-11-01"
   },
   "fred:CUSR0000SASL2RS": {
    "ok": true,
-   "last": "2026-10-01"
+   "last": "2026-11-01"
   },
   "fred:CUSR0000SAH1": {
    "ok": true,
-   "last": "2026-10-01"
+   "last": "2026-11-01"
   },
   "fred:PCEPI": {
    "ok": true,
@@ -639,63 +639,63 @@
   },
   "fred:ICSA": {
    "ok": true,
-   "last": "2026-11-28"
+   "last": "2026-12-05"
   },
   "fred:CCSA": {
    "ok": true,
-   "last": "2026-11-21"
+   "last": "2026-11-28"
   },
   "fred:DGS3MO": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:DGS6MO": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:DGS1": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:DGS2": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:DGS5": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:DGS10": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:DGS30": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:DFII10": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:T5YIE": {
    "ok": true,
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "fred:T10YIE": {
    "ok": true,
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "fred:T5YIFR": {
    "ok": true,
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "fred:SOFR": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:EFFR": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "fred:DFEDTARU": {
    "ok": true,
